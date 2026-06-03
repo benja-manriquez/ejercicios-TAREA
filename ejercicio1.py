@@ -13,3 +13,7 @@ while True:
 
         monto_descuento = precio * (descuento / 100)
         precio_final = precio - monto_descuento
+        print("\nProducto:", nombre)
+        print("Precio original:", precio)
+        print("Descuento:", descuento, "%")
+        print("Precio final:", precio_final)
