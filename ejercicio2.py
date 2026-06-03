@@ -12,3 +12,11 @@ while True:
             continue
         suma_notas = suma_notas + nota
         contador = contador + 1
+        promedio = suma_notas / cantidad_notas
+        promedio_redondeado = round(promedio, 2)
+        print("\nPromedio:", promedio_redondeado)
+        if promedio_redondeado >= 4.0:
+            print("Estado: APROBADO")
+        else:
+            print("Estado: REPROBADO")
+        break
