@@ -19,3 +19,16 @@ while True:
                 print("Saldo actual: " + str(saldo))
         except ValueError:
             print("Error: Ingrese un monto numérico válido.")
+    elif opcion == 3:
+        try:
+            giro = float(input("Monto a girar: "))
+            if giro <= 0:
+                print("Error: El monto a girar debe ser mayor a 0.")
+            elif giro > saldo:
+                print("Error: Fondos insuficientes. Su saldo disponible es " + str(saldo))
+            else:
+                saldo = saldo - giro
+                print("Giro realizado con éxito.")
+                print("Saldo actual: " + str(saldo))
+        except ValueError:
+            print("Error: Ingrese un monto numérico válido.")
