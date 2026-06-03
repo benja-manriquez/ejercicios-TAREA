@@ -32,3 +32,8 @@ while True:
                 print("Saldo actual: " + str(saldo))
         except ValueError:
             print("Error: Ingrese un monto numérico válido.")
+    elif opcion == 4:
+            print("Gracias por utilizar el cajero automático. ¡Hasta luego!")
+            break        
+    else:
+            print("Opción no válida. Por favor, elija una opción del 1 al 4.")
