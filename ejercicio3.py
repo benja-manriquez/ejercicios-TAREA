@@ -5,10 +5,10 @@ while True:
     print("2. Depositar dinero")
     print("3. Girar dinero")
     print("4. Salir")
-    opcion = int(input("\nSeleccione una opción: "))
-    if opcion == 1:
+    opcion=(input("\nSeleccione una opción: "))
+    if opcion=='1':
         print("Su saldo actual es: " + str(saldo))
-    elif opcion == 2:
+    elif opcion=='2':
         try:
             deposito = float(input("Monto a depositar: "))
             if deposito <= 0:
@@ -19,7 +19,7 @@ while True:
                 print("Saldo actual: " + str(saldo))
         except ValueError:
             print("Error: Ingrese un monto numérico válido.")
-    elif opcion == 3:
+    elif opcion=='3':
         try:
             giro = float(input("Monto a girar: "))
             if giro <= 0:
@@ -32,8 +32,8 @@ while True:
                 print("Saldo actual: " + str(saldo))
         except ValueError:
             print("Error: Ingrese un monto numérico válido.")
-    elif opcion == 4:
-            print("Gracias por utilizar el cajero automático. ¡Hasta luego!")
-            break        
+    elif opcion=='4':
+        print("Gracias por utilizar el cajero automático. ¡Hasta luego!")
+        break        
     else:
-            print("Opción no válida. Por favor, elija una opción del 1 al 4.")
+        print("Opción no válida. Por favor, elija una opción del 1 al 4.")
